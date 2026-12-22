@@ -1,4 +1,4 @@
-# Assignment-on-educg.net
+# Assignment-on-educg.net-semester-1
 
 WheatA3 在“希冀”（[course.educg.net](https://course.educg.net/)）平台上的编程作业。
 
